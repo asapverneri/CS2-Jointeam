@@ -49,3 +49,14 @@ Located in the folder `counterstrikesharp/configs/plugins/CS2Jointeam`
 </div>
 
 ---
+
+## 💖 Support My Work
+
+<div align="center">
+  <a href="https://www.paypal.com/paypalme/PeliluolaCS2">
+    <img src="https://img.shields.io/badge/Donate-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Donate via PayPal" />
+  </a>
+  <a href="https://buy.stripe.com/cN2dThbavflW05G7sz">
+    <img src="https://img.shields.io/badge/Donate-Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Donate via Stripe" />
+  </a>
+</div>

@@ -9,7 +9,7 @@
 
     <ItemGroup>
         <PackageReference Include="CounterStrikeSharp.API" Version="*" />
-        <PackageReference Include="CSSharpUtils" Version="1.0.4" />
+        <PackageReference Include="CSSharpUtils" Version="1.0.9" />
     </ItemGroup>
 
     <ItemGroup>

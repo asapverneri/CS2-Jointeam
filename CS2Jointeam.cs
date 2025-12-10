@@ -11,7 +11,7 @@ public class CS2Jointeam : BasePlugin, IPluginConfig<CS2JointeamConfig>
     public override string ModuleName => "CS2 Jointeam";
     public override string ModuleDescription => "Basic plugin to join different teams";
     public override string ModuleAuthor => "verneri";
-    public override string ModuleVersion => "1.0.0";
+    public override string ModuleVersion => "1.0.1";
 
     public CS2JointeamConfig Config { get; set; } = new();
 
@@ -30,6 +30,8 @@ public class CS2Jointeam : BasePlugin, IPluginConfig<CS2JointeamConfig>
 
     public void OnCommandct(CCSPlayerController? playerController, CommandInfo command)
     {
+        if (playerController == null)
+            return;
 
         if (playerController.TeamNum == 3)
         {
@@ -51,6 +53,9 @@ public class CS2Jointeam : BasePlugin, IPluginConfig<CS2JointeamConfig>
 
     public void OnCommandterrorist(CCSPlayerController? playerController, CommandInfo command)
     {
+        if (playerController == null)
+            return;
+
         if (playerController.TeamNum == 2)
         {
             command.ReplyToCommand($"{Localizer["already.inteam", CsTeam.Terrorist]}");
@@ -71,6 +76,9 @@ public class CS2Jointeam : BasePlugin, IPluginConfig<CS2JointeamConfig>
 
     public void OnCommandspectate(CCSPlayerController? playerController, CommandInfo command)
     {
+        if (playerController == null)
+            return;
+
         if (playerController.TeamNum == 1)
         {
             command.ReplyToCommand($"{Localizer["already.inteam", CsTeam.Spectator]}");
@@ -85,7 +93,7 @@ public class CS2Jointeam : BasePlugin, IPluginConfig<CS2JointeamConfig>
         }else
         {
             playerController.MoveToTeam(CsTeam.Spectator);
-            command.ReplyToCommand($"{Localizer["moved.spec", CsTeam.CounterTerrorist]}");
+            command.ReplyToCommand($"{Localizer["moved.spec", CsTeam.Spectator]}");
         }
     }
 }
