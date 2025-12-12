@@ -1,0 +1,9 @@
+{
+  "moved.ct": "{purple}[CS2Jointeam] {yellow}你已被移动至 {0} 阵营！",
+  "moved.t": "{purple}[CS2Jointeam] {yellow}你已被移动至 {0} 阵营！",
+  "moved.spec": "{purple}[CS2Jointeam] {yellow}你已被移动至 {0} 阵营！",
+  "already.inteam": "{purple}[CS2Jointeam] {red}你已经在 {0} 阵营了！",
+  "team.ct": "CT",
+  "team.t": "T",
+  "team.spec": "观察"
+}
