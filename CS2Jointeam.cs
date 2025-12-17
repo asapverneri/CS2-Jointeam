@@ -35,7 +35,7 @@ public class CS2Jointeam : BasePlugin, IPluginConfig<CS2JointeamConfig>
 
         if (playerController.TeamNum == 3)
         {
-            command.ReplyToCommand($"{Localizer["already.inteam", CsTeam.CounterTerrorist]}");
+            command.ReplyToCommand($"{Localizer["already.inteam", Localizer["team.ct"]]}");
             return;
         }
 
@@ -43,11 +43,11 @@ public class CS2Jointeam : BasePlugin, IPluginConfig<CS2JointeamConfig>
         {
             playerController.CommitSuicide(true, false);
             playerController.MoveToTeam(CsTeam.CounterTerrorist);
-            command.ReplyToCommand($"{Localizer["moved.ct", CsTeam.CounterTerrorist]}");
+            command.ReplyToCommand($"{Localizer["moved.ct", Localizer["team.ct"]]}");
         }else
         {
             playerController.MoveToTeam(CsTeam.CounterTerrorist);
-            command.ReplyToCommand($"{Localizer["moved.ct", CsTeam.CounterTerrorist]}");
+            command.ReplyToCommand($"{Localizer["moved.ct", Localizer["team.ct"]]}");
         }
     }
 
@@ -58,7 +58,7 @@ public class CS2Jointeam : BasePlugin, IPluginConfig<CS2JointeamConfig>
 
         if (playerController.TeamNum == 2)
         {
-            command.ReplyToCommand($"{Localizer["already.inteam", CsTeam.Terrorist]}");
+            command.ReplyToCommand($"{Localizer["already.inteam", Localizer["team.t"]]}");
             return;
         }
 
@@ -66,11 +66,11 @@ public class CS2Jointeam : BasePlugin, IPluginConfig<CS2JointeamConfig>
         {
             playerController.CommitSuicide(true, false);
             playerController.MoveToTeam(CsTeam.Terrorist);
-            command.ReplyToCommand($"{Localizer["moved.t", CsTeam.Terrorist]}");
+            command.ReplyToCommand($"{Localizer["moved.t", Localizer["team.t"]]}");
         }else
         {
             playerController.MoveToTeam(CsTeam.Terrorist);
-            command.ReplyToCommand($"{Localizer["moved.t", CsTeam.Terrorist]}");
+            command.ReplyToCommand($"{Localizer["moved.t", Localizer["team.t"]]}");
         }
     }
 
@@ -81,7 +81,7 @@ public class CS2Jointeam : BasePlugin, IPluginConfig<CS2JointeamConfig>
 
         if (playerController.TeamNum == 1)
         {
-            command.ReplyToCommand($"{Localizer["already.inteam", CsTeam.Spectator]}");
+            command.ReplyToCommand($"{Localizer["already.inteam", Localizer["team.spec"]]}");
             return;
         }
 
@@ -89,11 +89,11 @@ public class CS2Jointeam : BasePlugin, IPluginConfig<CS2JointeamConfig>
         {
             playerController.CommitSuicide(false, true);
             playerController.MoveToTeam(CsTeam.Spectator);
-            command.ReplyToCommand($"{Localizer["moved.spec", CsTeam.Spectator]}");
+            command.ReplyToCommand($"{Localizer["moved.spec", Localizer["team.spec"]]}");
         }else
         {
             playerController.MoveToTeam(CsTeam.Spectator);
-            command.ReplyToCommand($"{Localizer["moved.spec", CsTeam.Spectator]}");
+            command.ReplyToCommand($"{Localizer["moved.spec", Localizer["team.spec"]]}");
         }
     }
 }
