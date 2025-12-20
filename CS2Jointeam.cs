@@ -11,7 +11,7 @@ public class CS2Jointeam : BasePlugin, IPluginConfig<CS2JointeamConfig>
     public override string ModuleName => "CS2 Jointeam";
     public override string ModuleDescription => "Basic plugin to join different teams";
     public override string ModuleAuthor => "verneri";
-    public override string ModuleVersion => "1.0.1";
+    public override string ModuleVersion => "1.0.2";
 
     public CS2JointeamConfig Config { get; set; } = new();
 
